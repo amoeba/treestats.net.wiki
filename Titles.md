@@ -4,6 +4,7 @@
 
 ## Mappings
 ID  | Title
+--- | --------
 0   | Invalid
 1   | Adventurer
 2   | Archer
