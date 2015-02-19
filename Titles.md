@@ -1,6 +1,6 @@
 # Titles
 
-`EchoFilter` returns titles by a unique identifier (2 bytes) rather than by the title's name. I scanned `portal.dat` for the identifier<->name mappings.
+`EchoFilter` returns titles by a unique identifier (2 bytes) rather than by the title's name. I scanned `portal.dat` for the identifier<->name mappings. In the `portal.dat`, all titles names are prefixed with the text `ID_CharacterTitle_`. These prefixes have been removed in the table below.
 
 ## Mappings
 ID  | Title
