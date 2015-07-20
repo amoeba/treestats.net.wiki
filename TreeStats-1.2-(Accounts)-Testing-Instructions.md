@@ -26,7 +26,7 @@ Note: Your Display Name and Password are saved (in plain text) to disk and will 
 # Desired feedback
 - Any bugs relating to this accounts feature
 - Is the Account tab in the plugin's view well-designed?
-- Is the Account view on the website working.
+- Is the Account view on the website working?
 - Do you have any suggestions for more features in the plugin or website account view?
 
 Thanks again. Please get in touch at petridish@gmail.com with any questions. You can also get a hold of me on IRC at irc.freenode.net/#treestats or Slack at treestats.
