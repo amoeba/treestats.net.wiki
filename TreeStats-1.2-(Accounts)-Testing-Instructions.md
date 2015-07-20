@@ -1,3 +1,6 @@
+**Update: July 19th: The posted version of the DLL had a build error and I need to resolve it. **
+
+
 Thanks for agreeing to test TreeStats 1.2. The major addition in this version is the TreeStats Accounts feature, where all uploaded characters (even across accounts) are linked under a common Display Name of your choosing. This will you let people viewing your profile view your characters across accounts in one place. I've implemented a dynamic table view that lets you view and sort the characters under your TreeStats Account by various common fields such as Rank, Luminance XP, or Allegiance.
 
 That view is located at http://treestats.net/account/{YourDisplayName}
@@ -11,7 +14,7 @@ Characters aren't updated retroactively so you'll have to log into any character
 
 1. Download the pre-release version of TreeStats 1.2
 
-https://dl.dropboxusercontent.com/u/12456/TreeStats-1.2.dll
+** Link removed for now, sorry**
 
 2. Remove the old version from Decal
 3. Add this new version to Decal. Verify that you see version 1.2 in the plugin list in Decal.
