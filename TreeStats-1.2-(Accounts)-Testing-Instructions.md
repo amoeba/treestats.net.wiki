@@ -14,7 +14,7 @@ Characters aren't updated retroactively so you'll have to log into any character
 
 1. Download the pre-release version of TreeStats 1.2
 
-** Link removed for now, sorry**
+** Link removed for now, sorry. See first line of this document.**
 
 2. Remove the old version from Decal
 3. Add this new version to Decal. Verify that you see version 1.2 in the plugin list in Decal.
